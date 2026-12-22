@@ -1,0 +1,1050 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>徒儿饶了五位绝美师父_仙侠修炼领悟_师徒羁绊人物志</title>
+<meta name="description" content="徒儿饶了五位绝美师父主题站，收录师徒修炼心得、人物志、剧情解析与同好精选，呈现五位绝美师父与徒儿之间的仙侠日常。">
+<meta name="keywords" content="徒儿饶了五位绝美师父,师徒修仙,绝美师父,仙侠日常">
+<meta name="theme-color" content="#1f2a44">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b2233;
+  --ink-2:#39435c;
+  --muted:#6b7488;
+  --line:#dde2ec;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --primary:#3d4ea8;
+  --primary-2:#5b6fd6;
+  --primary-soft:#eaedfb;
+  --gold:#c08a3e;
+  --rose:#b4547a;
+  --jade:#2f8f7c;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(27,34,51,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible{outline:3px solid var(--primary-2);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:999;}
+.skip-link:focus{left:1rem;top:1rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.5px;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--primary-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--primary-soft);border:1px solid var(--line);
+  color:var(--ink);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;align-items:center;}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--primary-soft);color:var(--primary);text-decoration:none;}
+.nav a.active{background:var(--primary);color:#fff;}
+.header-cta{
+  background:linear-gradient(135deg,var(--primary),var(--primary-2));
+  color:#fff;border:none;border-radius:10px;padding:.55rem 1rem;cursor:pointer;
+  font-size:.92rem;font-weight:600;transition:transform .2s,box-shadow .2s;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(61,78,168,.3);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 12% 20%,rgba(91,111,214,.20),transparent 45%),
+    radial-gradient(circle at 88% 78%,rgba(180,84,122,.16),transparent 48%),
+    linear-gradient(160deg,#eef1fc 0%,#f7f5fb 60%,#eef4f6 100%);
+  padding:3.6rem 0 3.2rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .9rem;font-size:.82rem;color:var(--primary);font-weight:600;
+  box-shadow:0 4px 14px rgba(61,78,168,.10);
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.35;margin:.9rem 0 .8rem;letter-spacing:.5px;}
+.hero h1 em{font-style:normal;color:var(--primary);}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;padding:.72rem 1.35rem;
+  font-size:.96rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#fff;}
+.btn-primary:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(61,78,168,.32);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);}
+.btn-ghost:hover{border-color:var(--primary-2);color:var(--primary);text-decoration:none;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;max-width:520px;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem;text-align:center;}
+.stat b{display:block;font-size:1.25rem;color:var(--primary);}
+.stat span{font-size:.78rem;color:var(--muted);}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:20px;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.8);}
+.hero-note{
+  position:absolute;left:-10px;bottom:-18px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.65rem .95rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);
+  max-width:230px;
+}
+.hero-note b{color:var(--primary);}
+
+/* Sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:760px;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .5rem;letter-spacing:.4px;}
+.section-head p{color:var(--muted);margin:0;font-size:.97rem;}
+.kicker{
+  font-size:.8rem;letter-spacing:2px;color:var(--rose);font-weight:700;text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:0 4px 16px rgba(27,34,51,.05);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cbd4ea;}
+
+/* Master cards */
+.master-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;}
+.master{padding:0;overflow:hidden;display:flex;flex-direction:column;}
+.master img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.master-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.master-body h3{margin:0;font-size:1.06rem;}
+.master-role{font-size:.78rem;font-weight:700;color:#fff;background:var(--primary);border-radius:999px;padding:.12rem .6rem;align-self:flex-start;}
+.master-body p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.tag-row{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.15rem;}
+.tag{font-size:.75rem;background:var(--primary-soft);color:var(--primary);border-radius:7px;padding:.12rem .5rem;}
+.master-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);}
+.like-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .75rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-2);display:inline-flex;gap:.32rem;align-items:center;transition:.2s;
+}
+.like-btn:hover{border-color:var(--rose);color:var(--rose);}
+.like-btn.liked{background:#fdeef4;border-color:var(--rose);color:var(--rose);}
+.fav-btn{background:none;border:none;cursor:pointer;font-size:1.05rem;color:#c3cadb;transition:.2s;}
+.fav-btn.on{color:var(--gold);transform:scale(1.08);}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.8rem 1rem;margin-bottom:1.4rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .9rem;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--primary-2);color:var(--primary);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.search-box{display:flex;gap:.5rem;align-items:center;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .85rem;font-size:.9rem;
+  width:min(260px,60vw);font-family:inherit;color:var(--ink);background:#fbfcfe;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--primary-2);box-shadow:0 0 0 3px rgba(91,111,214,.16);}
+.search-hint{font-size:.82rem;color:var(--muted);}
+
+/* Story list */
+.story-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem;}
+.story{padding:1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;}
+.story h3{margin:0;font-size:1.05rem;line-height:1.5;}
+.story .meta{font-size:.78rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap;}
+.story p{margin:0;font-size:.92rem;color:var(--ink-2);}
+.story-foot{display:flex;gap:.6rem;align-items:center;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);}
+.link-btn{background:none;border:none;color:var(--primary);font-size:.85rem;cursor:pointer;padding:.2rem 0;font-family:inherit;}
+.link-btn:hover{text-decoration:underline;}
+.reply-panel{
+  display:none;margin-top:.6rem;background:#f8f9fd;border:1px solid var(--line);border-radius:10px;
+  padding:.75rem .9rem;font-size:.86rem;color:var(--ink-2);
+}
+.reply-panel.open{display:block;}
+.reply-panel ul{margin:.35rem 0 0;padding-left:1.1rem;}
+.no-result{display:none;text-align:center;color:var(--muted);padding:2rem 0;font-size:.95rem;}
+
+/* Timeline / two column */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:1.6rem;align-items:start;}
+.timeline{list-style:none;margin:0;padding:0 0 0 1.2rem;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.3rem 1.1rem;}
+.timeline li:last-child{padding-bottom:0;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.62rem;top:.55rem;width:11px;height:11px;border-radius:50%;
+  background:var(--primary);box-shadow:0 0 0 4px var(--primary-soft);
+}
+.timeline h3{margin:0 0 .2rem;font-size:1rem;}
+.timeline small{color:var(--gold);font-weight:600;font-size:.8rem;}
+.timeline p{margin:.2rem 0 0;font-size:.9rem;color:var(--ink-2);}
+.aside-card{padding:1.2rem 1.3rem;}
+.aside-card h3{margin:0 0 .6rem;font-size:1.05rem;}
+.aside-card p{font-size:.9rem;color:var(--ink-2);margin:.4rem 0;}
+.aside-card ul{margin:.5rem 0 0;padding-left:1.15rem;font-size:.9rem;color:var(--ink-2);}
+.aside-card li{margin-bottom:.35rem;}
+
+/* Spotlight */
+.spotlight{
+  display:grid;grid-template-columns:.95fr 1.05fr;gap:1.8rem;align-items:center;
+  background:linear-gradient(135deg,#20294a,#37437a);color:#eef1fb;border-radius:20px;padding:2rem;
+  box-shadow:var(--shadow);
+}
+.spotlight img{border-radius:14px;}
+.spotlight h2{color:#fff;margin:.3rem 0 .7rem;font-size:clamp(1.3rem,2.2vw,1.7rem);}
+.spotlight p{color:#cbd3ec;font-size:.95rem;}
+.spotlight .quote{font-size:1.02rem;color:#fff;border-left:3px solid var(--gold);padding-left:.9rem;margin:1rem 0;}
+.spotlight-chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.9rem;}
+.spotlight-chips span{background:rgba(255,255,255,.12);border-radius:999px;padding:.2rem .75rem;font-size:.8rem;color:#e6eaf9;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  font-family:inherit;align-items:center;
+}
+.faq-q:hover{background:#f8f9fd;}
+.faq-q .ico{color:var(--primary);font-size:1.1rem;transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .ico{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;font-size:.92rem;color:var(--ink-2);}
+.faq-item.open .faq-a{display:block;}
+
+/* Comment area */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;}
+.comment-box textarea{
+  width:100%;min-height:92px;border:1px solid var(--line);border-radius:10px;padding:.7rem .85rem;
+  font-family:inherit;font-size:.92rem;resize:vertical;color:var(--ink);background:#fbfcfe;
+}
+.comment-box textarea:focus{outline:none;border-color:var(--primary-2);box-shadow:0 0 0 3px rgba(91,111,214,.15);}
+.comment-actions{display:flex;justify-content:space-between;align-items:center;gap:.8rem;margin-top:.7rem;flex-wrap:wrap;}
+.comment-list{margin-top:1.1rem;display:grid;gap:.7rem;}
+.comment-item{background:#f8f9fd;border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;font-size:.9rem;color:var(--ink-2);}
+.comment-item b{color:var(--ink);}
+.comment-item time{font-size:.76rem;color:var(--muted);margin-left:.5rem;}
+
+/* Join / newsletter */
+.join-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;}
+.join-card{padding:1.2rem 1.25rem;display:flex;flex-direction:column;gap:.45rem;}
+.join-card h3{margin:0;font-size:1.02rem;}
+.join-card p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.join-card .num{font-size:.76rem;font-weight:700;color:var(--rose);letter-spacing:1px;}
+
+/* Footer */
+.site-footer{background:#1b2233;color:#c3cbe0;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;}
+.site-footer p{font-size:.87rem;margin:0 0 .6rem;line-height:1.85;}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.87rem;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#b9c2dc;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#93a0bd;}
+
+/* Floating */
+.float-bar{position:fixed;right:1.1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.55rem;z-index:70;}
+.float-btn{
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  cursor:pointer;font-size:1rem;display:grid;place-items:center;box-shadow:0 6px 18px rgba(27,34,51,.14);
+  transition:.22s;
+}
+.float-btn:hover{background:var(--primary);color:#fff;border-color:var(--primary);transform:translateY(-2px);}
+#backTop{opacity:0;visibility:hidden;transition:.25s;}
+#backTop.show{opacity:1;visibility:visible;}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b2233;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.88rem;
+  opacity:0;visibility:hidden;transition:.28s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,26,40,.55);display:none;place-items:center;z-index:110;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;width:min(520px,94vw);max-height:86vh;overflow:auto;padding:1.4rem 1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem;}
+.modal p{font-size:.92rem;color:var(--ink-2);}
+.modal .modal-foot{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem;}
+.field{margin-bottom:.8rem;}
+.field label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:.3rem;}
+.field input,.field textarea{
+  width:100%;border:1px solid var(--line);border-radius:9px;padding:.55rem .8rem;font-family:inherit;font-size:.92rem;color:var(--ink);background:#fbfcfe;
+}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--primary-2);box-shadow:0 0 0 3px rgba(91,111,214,.15);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .split{grid-template-columns:1fr;}
+  .spotlight{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:inline-block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw .9rem;box-shadow:0 12px 26px rgba(27,34,51,.1);
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;align-items:stretch;gap:.2rem;}
+  .nav a{padding:.7rem .9rem;font-size:1rem;}
+  .header-cta{display:none;}
+  section{padding:2.4rem 0;}
+  .hero{padding:2.6rem 0 2.4rem;}
+  .hero-note{position:static;margin-top:.9rem;max-width:100%;}
+  .hero-stats{grid-template-columns:1fr;max-width:100%;}
+  .filter-bar{flex-direction:column;align-items:stretch;}
+  .search-box input{width:100%;}
+  .search-hint{text-align:left;}
+  .footer-grid{grid-template-columns:1fr;}
+  .float-bar{right:.7rem;bottom:.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"徒儿饶了五位绝美师父",
+  "url":"https://www.example.com/tuer-raole-wuwei-jueimei-shifu",
+  "description":"徒儿饶了五位绝美师父主题站，收录师徒修炼心得、人物志、剧情解析与同好精选，呈现五位绝美师父与徒儿之间的仙侠日常。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"徒儿饶了五位绝美师父"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">师</span>
+      <span>徒儿饶了五位绝美师父</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#masters">五位师父</a></li>
+        <li><a href="#stories">修行手记</a></li>
+        <li><a href="#path">修炼路线</a></li>
+        <li><a href="#spotlight">人物特写</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">同好留言</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="joinBtn">加入同修</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">◆ 师徒仙侠 · 人物志与修行日常</span>
+        <h1 id="heroTitle">徒儿饶了<em>五位绝美师父</em>，一天也离不开的山门修炼课</h1>
+        <p class="lead">清音、霜华、拂雪、墨璃、云栖——五位性格迥异的绝美师父，把一座山门过成了烟火人间。这里记录徒儿的修炼心得、师父们的教导方式，以及那些让人忍不住笑出声又鼻尖发酸的师徒羁绊。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#masters">认识五位师父</a>
+          <a class="btn btn-ghost" href="#stories">读徒儿修行手记</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>5 位</b><span>绝美师父阵容</span></div>
+          <div class="stat"><b>120+</b><span>师徒修炼片段</span></div>
+          <div class="stat"><b>36 卷</b><span>修行路线手札</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=70" width="900" height="620" alt="晨雾中的仙山云海，象征五位绝美师父所在的山门修炼之地" loading="eager">
+        <figcaption class="hero-note"><b>山门在此。</b>五位师父各守一峰，徒儿每日奔波在五峰之间，修炼与挨训并行。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="masters" aria-labelledby="mastersTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">The Five</span>
+        <h2 id="mastersTitle">五位绝美师父，五种截然不同的教导</h2>
+        <p>徒儿饶了五位绝美师父——不是求饶，而是真心话。每一位师父都有自己的剑意、脾气与专长，也正是她们，让徒儿饶了五位绝美师父这句话成了山门里最常说的一句玩笑。</p>
+      </div>
+      <div class="master-grid" id="masterGrid">
+        <article class="card master" data-tag="剑">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="雪山夜景，象征清音师父的冷冽剑意" loading="lazy">
+          <div class="master-body">
+            <span class="master-role">大师父 · 剑</span>
+            <h3>清音师父</h3>
+            <p>冷面心热，一手「听雪十三剑」从不外传，却总在徒儿练剑走形时默默把剑拾起来。她说话少，训练狠，可你总能在最冷的峰顶等来一碗热汤。</p>
+            <div class="tag-row"><span class="tag">剑意</span><span class="tag">自律</span><span class="tag">晨课</span></div>
+            <div class="master-foot">
+              <button class="like-btn" data-like="236" aria-pressed="false">♥ <span>236</span></button>
+              <button class="fav-btn" aria-label="收藏清音师父" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card master" data-tag="丹">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="云雾山脊，呼应霜华师父的丹道与耐心" loading="lazy">
+          <div class="master-body">
+            <span class="master-role">二师父 · 丹</span>
+            <h3>霜华师父</h3>
+            <p>丹房里的火候，她闭眼都能听出来。霜华师父用最温柔的语气讲最严厉的规矩：药材差一钱，重炼；心存侥幸，重来。她教会徒儿的，是耐心的重量。</p>
+            <div class="tag-row"><span class="tag">丹药</span><span class="tag">火候</span><span class="tag">耐心</span></div>
+            <div class="master-foot">
+              <button class="like-btn" data-like="198" aria-pressed="false">♥ <span>198</span></button>
+              <button class="fav-btn" aria-label="收藏霜华师父" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card master" data-tag="器">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="山间溪流与石阶，对应拂雪师父的炼器工序" loading="lazy">
+          <div class="master-body">
+            <span class="master-role">三师父 · 器</span>
+            <h3>拂雪师父</h3>
+            <p>炼器峰上火星四溅，拂雪师父的手却稳得像寒潭。她信奉「器物有灵」，也信奉「徒儿得先学会磨自己的性子」。她给的功课，永远是先做一百件最不起眼的小件。</p>
+            <div class="tag-row"><span class="tag">炼器</span><span class="tag">手法</span><span class="tag">耐性</span></div>
+            <div class="master-foot">
+              <button class="like-btn" data-like="174" aria-pressed="false">♥ <span>174</span></button>
+              <button class="fav-btn" aria-label="收藏拂雪师父" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card master" data-tag="符">
+          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="晨光山野，象征墨璃师父的符箓与灵思" loading="lazy">
+          <div class="master-body">
+            <span class="master-role">四师父 · 符</span>
+            <h3>墨璃师父</h3>
+            <p>她的符箓写得像诗，落笔快、心思更巧。墨璃师父最擅长一句话点醒徒儿：符不在纸上，在心念起落之间。跟着她学符，最先学的是如何安静下来。</p>
+            <div class="tag-row"><span class="tag">符箓</span><span class="tag">心念</span><span class="tag">静定</span></div>
+            <div class="master-foot">
+              <button class="like-btn" data-like="211" aria-pressed="false">♥ <span>211</span></button>
+              <button class="fav-btn" aria-label="收藏墨璃师父" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card master" data-tag="阵">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="森林深处的光影，代表云栖师父的阵法与全局观" loading="lazy">
+          <div class="master-body">
+            <span class="master-role">五师父 · 阵</span>
+            <h3>云栖师父</h3>
+            <p>云栖师父看山不是山，看的是阵眼与气脉。她常带徒儿在林间走一整日，只为了记住一条小径的走向。她的话：走到最后，阵法就长在你脚底下了。</p>
+            <div class="tag-row"><span class="tag">阵法</span><span class="tag">气脉</span><span class="tag">格局</span></div>
+            <div class="master-foot">
+              <button class="like-btn" data-like="189" aria-pressed="false">♥ <span>189</span></button>
+              <button class="fav-btn" aria-label="收藏云栖师父" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Journal</span>
+        <h2 id="storiesTitle">徒儿修行手记：分类浏览与关键词检索</h2>
+        <p>从剑法到心性，从晨课到夜谈，这里汇总了与五位绝美师父相关的修炼片段。用标签筛选或输入关键词，快速找到你想读的那一段师徒日常。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" id="chipRow" role="group" aria-label="按类别筛选修行手记">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="剑">剑法</button>
+          <button class="chip" data-filter="丹">丹道</button>
+          <button class="chip" data-filter="器">炼器</button>
+          <button class="chip" data-filter="符">符箓</button>
+          <button class="chip" data-filter="阵">阵法</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="search-hint" style="position:absolute;left:-9999px;">搜索修行手记</label>
+          <input id="searchInput" type="search" placeholder="搜索：师父 / 剑 / 丹火 / 阵眼…" autocomplete="off">
+          <span class="search-hint" id="searchCount" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <div class="story-grid" id="storyGrid">
+        <article class="card story" data-tag="剑" data-keyword="清音 听雪十三剑 晨课 剑意">
+          <h3>凌晨第四更，清音师父递来一把木剑</h3>
+          <div class="meta"><span>清音师父</span><span>2026-11-18</span><span>剑法</span></div>
+          <p>徒儿第一次在寒气最重的时候站上剑坪。清音师父不谈天赋，只说一句：先站到我守得住的时辰。那一日之后，徒儿饶了五位绝美师父成了剑坪上最实在的一句玩笑。</p>
+          <div class="story-foot">
+            <button class="link-btn reply-toggle" aria-expanded="false">展开点评</button>
+            <button class="link-btn copy-link" data-title="凌晨第四更，清音师父递来一把木剑">复制标题</button>
+          </div>
+          <div class="reply-panel">
+            <strong>同修点评</strong>
+            <ul>
+              <li>「听雪十三剑」最难的不是招式，是等雪落的那口气。</li>
+              <li>清音师父的晨课，向来只有早到的人才能领到热汤。</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card story" data-tag="丹" data-keyword="霜华 丹火 药材 火候 耐性">
+          <h3>霜华师父的丹房规矩：差一钱，重炼</h3>
+          <div class="meta"><span>霜华师父</span><span>2026-11-09</span><span>丹道</span></div>
+          <p>丹房里弥漫着甘苦交杂的气味。徒儿第一次把药材称错，霜华师父没发火，只把炉盖重新盖上，说：不是罚你，是让你记住手上这一钱的重量。此后徒儿再不敢凭手感估分毫。</p>
+          <div class="story-foot">
+            <button class="link-btn reply-toggle" aria-expanded="false">展开点评</button>
+            <button class="link-btn copy-link" data-title="霜华师父的丹房规矩：差一钱，重炼">复制标题</button>
+          </div>
+          <div class="reply-panel">
+            <strong>同修点评</strong>
+            <ul>
+              <li>火候靠耳朵听，这话听着玄，跟着练一月就懂了。</li>
+              <li>霜华师父的耐心，全藏在反复重炼的次数里。</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card story" data-tag="器" data-keyword="拂雪 炼器 小件 手法 淬火">
+          <h3>一百件小件之后，拂雪师父才许碰真炉</h3>
+          <div class="meta"><span>拂雪师父</span><span>2026-10-27</span><span>炼器</span></div>
+          <p>拂雪师父让徒儿从最不起眼的钉、扣、环做起。做到第九十七件时，手法忽然顺了，火星落在手背也不觉烫。她才点头：器物有灵，先磨自己的性子，再谈灵性。</p>
+          <div class="story-foot">
+            <button class="link-btn reply-toggle" aria-expanded="false">展开点评</button>
+            <button class="link-btn copy-link" data-title="一百件小件之后，拂雪师父才许碰真炉">复制标题</button>
+          </div>
+          <div class="reply-panel">
+            <strong>同修点评</strong>
+            <ul>
+              <li>炼器峰看着热闹，其实最考安静。</li>
+              <li>手感这件事，只能一件一件攒出来。</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card story" data-tag="符" data-keyword="墨璃 符箓 心念 静定 落笔">
+          <h3>墨璃师父教的第一张符，不写笔画只坐着</h3>
+          <div class="meta"><span>墨璃师父</span><span>2026-10-15</span><span>符箓</span></div>
+          <p>徒儿原以为学符先学笔法，墨璃师父却让徒儿静坐半日。等到心不再追着念头跑，才递来笔：符不在纸上，在心念起落之间。那张符写得极慢，却一次成了。</p>
+          <div class="story-foot">
+            <button class="link-btn reply-toggle" aria-expanded="false">展开点评</button>
+            <button class="link-btn copy-link" data-title="墨璃师父教的第一张符，不写笔画只坐着">复制标题</button>
+          </div>
+          <div class="reply-panel">
+            <strong>同修点评</strong>
+            <ul>
+              <li>先静心再落笔，这个顺序改不掉。</li>
+              <li>墨璃师父的符像诗，慢工里全是安定。</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card story" data-tag="阵" data-keyword="云栖 阵法 气脉 阵眼 林间">
+          <h3>云栖师父让徒儿记住一条小径的走向</h3>
+          <div class="meta"><span>云栖师父</span><span>2026-09-30</span><span>阵法</span></div>
+          <p>一整日在林间行走，云栖师父什么也没布置，只问：这条路的第三个拐弯，为什么该在那里？徒儿想了很久，才明白阵眼从不凭空而立，它长在真实的地势上。</p>
+          <div class="story-foot">
+            <button class="link-btn reply-toggle" aria-expanded="false">展开点评</button>
+            <button class="link-btn copy-link" data-title="云栖师父让徒儿记住一条小径的走向">复制标题</button>
+          </div>
+          <div class="reply-panel">
+            <strong>同修点评</strong>
+            <ul>
+              <li>看山不是山，看的是阵眼与气脉。</li>
+              <li>走到最后，阵法真的会长在脚下。</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card story" data-tag="剑 丹" data-keyword="五位师父 师徒羁绊 山门 同修 修炼">
+          <h3>五峰灯火齐亮的那一夜，徒儿终于不再躲责罚</h3>
+          <div class="meta"><span>五位师父</span><span>2026-09-12</span><span>师徒羁绊</span></div>
+          <p>那一夜，五位师父各自从峰顶下来，没有责备，只把各自的功课摊在石桌上：剑、丹、器、符、阵，五条路摆得清清楚楚。徒儿忽然明白，徒儿饶了五位绝美师父的玩笑背后，是五份不肯放手的教导。</p>
+          <div class="story-foot">
+            <button class="link-btn reply-toggle" aria-expanded="false">展开点评</button>
+            <button class="link-btn copy-link" data-title="五峰灯火齐亮的那一夜，徒儿终于不再躲责罚">复制标题</button>
+          </div>
+          <div class="reply-panel">
+            <strong>同修点评</strong>
+            <ul>
+              <li>严厉和温柔，在这座山门里从不冲突。</li>
+              <li>徒儿怕的从来是辜负，不是责罚。</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的手记，换个关键词试试，比如「剑」「丹火」「阵眼」。</p>
+    </div>
+  </section>
+
+  <section id="path" aria-labelledby="pathTitle">
+    <div class="wrap split">
+      <div>
+        <div class="section-head">
+          <span class="kicker">Roadmap</span>
+          <h2 id="pathTitle">徒儿在五位师父门下的修行路线</h2>
+          <p>五位绝美师父并非各教各的，她们把徒儿的成长分成三条并行又互相牵制的路线：手上的功夫、心里的定力、眼里的格局。以下时间线记录了徒儿在她们门下逐步走完的阶段。</p>
+        </div>
+        <ol class="timeline">
+          <li>
+            <small>第一阶段 · 入门</small>
+            <h3>先站住，再谈招式</h3>
+            <p>清音师父的晨课与云栖师父的山间行走交替进行。徒儿学会守时，也学会在陌生的林子里辨清方向。此阶段最常听到的一句话是：别急着抬手。</p>
+          </li>
+          <li>
+            <small>第二阶段 · 打底</small>
+            <h3>把火候与手法磨进骨头里</h3>
+            <p>霜华师父的丹房与拂雪师父的炼器峰同时开课。一个教耐心，一个教手感，两件事互相印证：心不稳，火就飘；手不静，器就有瑕。</p>
+          </li>
+          <li>
+            <small>第三阶段 · 定心</small>
+            <h3>从符箓里学会安静</h3>
+            <p>墨璃师父把静定放在笔法之前。徒儿渐渐发现，前面两位师父教的耐心与手感，原来都指向同一件事——心念不浮的时候，功夫才长得住。</p>
+          </li>
+          <li>
+            <small>第四阶段 · 合流</small>
+            <h3>五条路收在一处</h3>
+            <p>当剑、丹、器、符、阵第一次在徒儿手里接上，五位师父不约而同地安静下来。那天之后，徒儿饶了五位绝美师父不再是求饶，而是一句带着敬意的自嘲。</p>
+          </li>
+        </ol>
+      </div>
+
+      <aside class="card aside-card">
+        <h3>师父们的教导方式对照</h3>
+        <p>同样是严格，五位绝美师父落点完全不同，这也是徒儿能在短时间内把五门功课都啃下来的原因。</p>
+        <ul>
+          <li><strong>清音师父：</strong>用时间压性子，宁可少练一招，不许迟到一时。</li>
+          <li><strong>霜华师父：</strong>用重复磨细心，差一钱就重来，不解释给谁听。</li>
+          <li><strong>拂雪师父：</strong>用繁琐去浮躁，小件做够数，才谈得上灵性。</li>
+          <li><strong>墨璃师父：</strong>用安静换清晰，先坐得住，笔才落得稳。</li>
+          <li><strong>云栖师父：</strong>用脚步换格局，把地图走成一门本事。</li>
+        </ul>
+        <p style="margin-top:.9rem;">这五条并不互相打架。相反，当徒儿被剑法卡住，往往是在丹房里悟通了火候；当符箓写不顺，答案常常藏在上一次林间行走的记忆里。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="spotlight" aria-labelledby="spotlightTitle">
+    <div class="wrap">
+      <div class="spotlight">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" width="800" height="560" alt="薄雾弥漫的山谷，呈现徒儿与五位绝美师父共同修炼的山门气象" loading="lazy">
+        <div>
+          <span class="kicker" style="color:#f0c98a;">Spotlight</span>
+          <h2 id="spotlightTitle">五位师父同框的那一日：不是验收，是交接</h2>
+          <p>山门后的石坪上，五位绝美师父第一次同时到场。没有人考校徒儿的招式，她们只是把各自的器物放在石桌上：一柄听雪剑、一只丹炉、一件刚成型的小器、一叠符纸、一卷地形图。</p>
+          <p class="quote">「徒儿饶了五位绝美师父？」清音师父看着满脸紧张的徒儿，罕见地笑了笑，「我们只是想确认一件事——五样东西摆在一起，你选哪一样先拿。」</p>
+          <p>徒儿的回答是：先收好它们，一样也不丢。那一瞬，霜华师父轻轻点头，拂雪师父笑出了声，墨璃师父开始收拾符纸，云栖师父则把地图折好放进徒儿的衣袋。当日的山门很静，静得能听见各自心里的松下来。</p>
+          <div class="spotlight-chips">
+            <span>师徒羁绊</span><span>五峰同框</span><span>修炼交接</span><span>山门日常</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于徒儿饶了五位绝美师父的常见问答</h2>
+        <p>新来的同修常会问起这五位师父与徒儿之间的分工、相处方式与修炼节奏。以下问题按被问到的频率排列，逐条展开即可。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>「徒儿饶了五位绝美师父」这句话到底从哪来？</span>
+            <span class="ico" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">它最初只是徒儿在连续被五位师父布置功课后的口头禅，后来成了山门里大家互相打趣的说法。与其说求饶，不如说是承认：一个人扛不住五份严格，但五份严格轮流压下来，反而把人扶起来了。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>五位师父的专长会不会彼此冲突？</span>
+            <span class="ico" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">剑、丹、器、符、阵看似五条路，实则在基本功上高度重合：都要求心定、手稳、耐心够。墨璃师父的静定帮徒儿把清音师父的剑意站得更久，拂雪师父的手法又让丹房里的动作更省心。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>徒儿最怕哪一位师父？</span>
+            <span class="ico" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">徒儿嘴上说最怕霜华师父，因为丹房规矩不留情面；但同修们普遍觉得，真正让人紧张的是清音师父的沉默——她不说话的时候，你永远不知道自己哪里做对了、哪里还差一口气。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>新入门要按什么顺序接触五门功课？</span>
+            <span class="ico" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">建议先跟清音师父站住剑坪，再随云栖师父走山，把作息与方向感稳住；之后进入丹房和炼器峰磨耐性与手法；符箓放在中段，因为静定需要前面的积累；阵法可以贯穿全程，不必等最后。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>这五位师父日常真的会一起下山吗？</span>
+            <span class="ico" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">多半不会。五位绝美师父各有各的峰头，日程也难得凑齐，更多时候是徒儿自己跑五趟。不过每逢山门大事，比如交出五样功课的那一日，她们会不约而同地出现，且谁都不愿最先开口。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk" aria-labelledby="talkTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Community</span>
+        <h2 id="talkTitle">同修留言：说说你眼中的五位绝美师父</h2>
+        <p>读过这些片段后，你可以留下自己的看法。留言会即时显示在下方，也欢迎把喜欢的标题复制给同修一起读。</p>
+      </div>
+
+      <div class="comment-box">
+        <label for="commentInput" style="display:block;font-size:.88rem;color:#6b7488;margin-bottom:.4rem;">写下你的想法</label>
+        <textarea id="commentInput" placeholder="例如：我最好奇拂雪师父炼器峰的火候，和霜华师父丹房里的火候有什么不同……"></textarea>
+        <div class="comment-actions">
+          <span class="search-hint">留言会展示在下方列表，请保持友善交流。</span>
+          <button class="btn btn-primary" id="postComment" type="button">发布留言</button>
+        </div>
+        <div class="comment-list" id="commentList" aria-live="polite">
+          <div class="comment-item"><b>山间行者</b><time>2026-11-28</time><br>徒儿饶了五位绝美师父这句话，越读越像一种福气，有人肯一而再地管你练功。</div>
+          <div class="comment-item"><b>青石小院</b><time>2026-11-25</time><br>最喜欢云栖师父那段林间行走。阵法从来不是画在纸上的，是长在脚下的。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Join</span>
+        <h2 id="joinTitle">加入同修：三种方式继续读下去</h2>
+        <p>这座山门没有门槛，只有节奏。你可以选择重读某位师父的功课，也可以把整条修行路线走一遍。</p>
+      </div>
+      <div class="join-grid">
+        <article class="card join-card">
+          <span class="num">01</span>
+          <h3>从剑坪开始</h3>
+          <p>适合第一次来的同修。先跟着清音师父站过几个清晨，再决定往哪座峰去。</p>
+          <button class="link-btn" data-jump="#masters">回到五位师父</button>
+        </article>
+        <article class="card join-card">
+          <span class="num">02</span>
+          <h3>把路线走完</h3>
+          <p>按四阶段修行路线推进，把丹火、手法、静定、格局一次串起来，适合想系统读的人。</p>
+          <button class="link-btn" data-jump="#path">查看修炼路线</button>
+        </article>
+        <article class="card join-card">
+          <span class="num">03</span>
+          <h3>留下你的看法</h3>
+          <p>你眼中的五位绝美师父是什么样子？留言区一直开着，等你的那一段。</p>
+          <button class="link-btn" data-jump="#talk">前往留言</button>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>徒儿饶了五位绝美师父</h4>
+        <p>一座山门、五位绝美师父、一个总在两个时辰之间奔跑的徒儿。这里记录师徒修炼的细节、人物性格与那些不写进出师文却一直被记住的瞬间。</p>
+        <p>把功课放在桌上，把耐心留在手上，徒儿饶了五位绝美师父，也从此不再怕这五个字。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#masters">五位师父阵容</a></li>
+          <li><a href="#stories">徒儿修行手记</a></li>
+          <li><a href="#path">五门修行路线</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>师父专题</h4>
+        <ul>
+          <li><a href="#masters">清音师父 · 剑</a></li>
+          <li><a href="#masters">霜华师父 · 丹</a></li>
+          <li><a href="#masters">拂雪师父 · 器</a></li>
+          <li><a href="#masters">墨璃师父 · 符</a></li>
+          <li><a href="#masters">云栖师父 · 阵</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>同修交流</h4>
+        <ul>
+          <li><a href="#talk">留言区</a></li>
+          <li><a href="#join">加入同修</a></li>
+          <li><a href="#spotlight">五峰同框特写</a></li>
+          <li><a href="javascript:void(0)" id="shareFooter">分享本站</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 徒儿饶了五位绝美师父 · 内容持续更新</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-bar">
+  <button class="float-btn" id="shareBtn" title="分享本站" aria-label="分享本站">↗</button>
+  <button class="float-btn" id="backTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="modal">
+    <h3 id="joinModalTitle">加入同修</h3>
+    <p>留下称呼与一句你想读的方向，我们会在下一卷手记里优先整理相关内容。</p>
+    <form id="joinForm">
+      <div class="field">
+        <label for="joinName">称呼</label>
+        <input id="joinName" type="text" placeholder="例如：山间行者" required>
+      </div>
+      <div class="field">
+        <label for="joinNote">想读的方向</label>
+        <textarea id="joinNote" rows="3" placeholder="例如：想看拂雪师父炼器峰与霜华师父丹房火候的对比"></textarea>
+      </div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-ghost" id="joinCancel">先看看</button>
+        <button type="submit" class="btn btn-primary">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* Like buttons with visible state */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-like'),10);
+      var num=btn.querySelector('span');
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      num.textContent=liked?base+1:base;
+    });
+  });
+
+  /* Favorite toggle */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★':'☆';
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      showToast(on?'已收藏这位师父':'已取消收藏');
+    });
+  });
+
+  /* Filter chips + search */
+  var chips=document.querySelectorAll('.chip');
+  var stories=document.querySelectorAll('.story');
+  var searchInput=document.getElementById('searchInput');
+  var searchCount=document.getElementById('searchCount');
+  var noResult=document.getElementById('noResult');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    stories.forEach(function(s){
+      var tag=s.getAttribute('data-tag')||'';
+      var kw=s.getAttribute('data-keyword')||'';
+      var text=(s.textContent+' '+tag+' '+kw).toLowerCase();
+      var matchFilter=(currentFilter==='all')||tag.indexOf(currentFilter)>-1;
+      var matchQuery=q===''||text.indexOf(q)>-1;
+      var show=matchFilter&&matchQuery;
+      s.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    searchCount.textContent='显示 '+visible+' 条';
+    noResult.style.display=visible===0?'block':'none';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  applyFilter();
+
+  /* Reply panel toggle */
+  document.querySelectorAll('.reply-toggle').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var panel=btn.closest('.story').querySelector('.reply-panel');
+      var open=panel.classList.toggle('open');
+      btn.textContent=open?'收起点评':'展开点评';
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* Copy link/title toast */
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var title=btn.getAttribute('data-title')||'徒儿饶了五位绝美师父';
+      var text=title+' - 徒儿饶了五位绝美师父';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){showToast('标题已复制');},function(){showToast('已选中：'+title);});
+      }else{
+        showToast('标题已复制：'+title);
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* Comment posting */
+  var commentInput=document.getElementById('commentInput');
+  var commentList=document.getElementById('commentList');
+  document.getElementById('postComment').addEventListener('click',function(){
+    var val=(commentInput.value||'').trim();
+    if(!val){showToast('请先写下留言内容');commentInput.focus();return;}
+    var item=document.createElement('div');
+    item.className='comment-item';
+    var name='同修';
+    name=name+'<b> '+name+'</b><time>2026-12-03</time><br>';
+    item.innerHTML='<b>新同修</b><time>2026-12-03</time><br>'+val.replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    commentList.insertBefore(item,commentList.firstChild);
+    commentInput.value='';
+    showToast('留言已发布，感谢交流');
+  });
+
+  /* Join modal */
+  var joinModal=document.getElementById('joinModal');
+  var joinBtn=document.getElementById('joinBtn');
+  function openModal(){
+    joinModal.classList.add('show');
+    document.getElementById('joinName').focus();
+  }
+  function closeModal(){joinModal.classList.remove('show');}
+  joinBtn.addEventListener('click',openModal);
+  document.getElementById('joinCancel').addEventListener('click',closeModal);
+  joinModal.addEventListener('click',function(e){if(e.target===joinModal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  document.getElementById('joinForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=(document.getElementById('joinName').value||'').trim();
+    if(!name){showToast('请填写称呼');return;}
+    closeModal();
+    showToast('已加入同修，'+(document.getElementById('joinNote').value.trim()?'会优先整理你想读的方向':'欢迎常来山门'));
+    this.reset();
+  });
+
+  /* Jump buttons */
+  document.querySelectorAll('[data-jump]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var target=document.querySelector(b.getAttribute('data-jump'));
+      if(target)target.scrollIntoView({behavior:'smooth'});
+    });
+  });
+
+  /* Share */
+  function shareSite(){
+    var url=location.href;
+    if(navigator.share){
+      navigator.share({title:'徒儿饶了五位绝美师父',text:'五位绝美师父与徒儿的山门修炼日常',url:url}).catch(function(){});
+      return;
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('本站链接已复制，可分享给同修');},function(){showToast('请手动复制当前网址分享');});
+    }else{
+      showToast('请手动复制当前网址分享');
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click',shareSite);
+  document.getElementById('shareFooter').addEventListener('click',shareSite);
+
+  /* Back to top */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* Nav active state on scroll */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var idx=0;
+    sections.forEach(function(sec,i){if(sec.offsetTop<=pos)idx=i;});
+    navLinks.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
